@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Catedral Metropolitana",
+    "detail": "Centro Histórico",
+    "price": 32,
+    "zone": "Zona 1"
+  },
+  {
+    "name": "Ciudad Cayalá",
+    "detail": "Paseo Cayalá",
+    "price": 45,
+    "zone": "Zona 16"
+  },
+  {
+    "name": "La Aurora",
+    "detail": "Aeropuerto",
+    "price": 28,
+    "zone": "Zona 13"
+  },
+  {
+    "name": "Museo Popol Vuh",
+    "detail": "Universidad Francisco Marroquín",
+    "price": 55,
+    "zone": "Zona 10"
+  },
+  {
+    "name": "Centro Cívico",
+    "detail": "Municipalidad",
+    "price": 38,
+    "zone": "Zona 1"
+  },
+  {
+    "name": "Campus central USAC",
+    "detail": "Ciudad Universitaria",
+    "price": 18,
+    "zone": "Zona 12"
+  }
+]
