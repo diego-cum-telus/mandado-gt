@@ -16,6 +16,16 @@ Uber Technologies reported US$10.053 billion in global net income attributable t
 
 A US$5 billion tax benefit lifted group earnings. Courier margins in Guatemala remain unknown. The cited results are company-wide. They do not demonstrate product profitability in Guatemala.
 
+## Download evidence and profit test
+
+[Uber on Google Play](https://play.google.com/store/apps/details?hl=en&id=com.ubercab) shows **1B+ worldwide Android downloads**. This public lifetime threshold covers the entire reference app. It excludes iOS and cannot tell us how many users are active, local or paying. The prototype has no published install or profit history.
+
+Sensor Tower estimated a December 2025 peak of 9,600 weekly downloads for Uber’s rider app in Guatemala across platforms. This includes riders and says little about courier operators. [Guatemala estimate](https://sensortower.com/blog/2025-q4-unified-top-5-carpooling-and-ridesharing-apps-units-gt-63e3708de1714cfff1489d09)
+
+Track the first 100 new Guatemala installs by acquisition channel in a future release. Count activation when a user marks a delivery complete. Measure day-seven return among all new installs old enough to qualify. In the pilot use manual counts with consent. Keep sample data and staff installs separate.
+
+The proposed contribution per paid store is **Q95**. Track payer conversion separately from installs, especially when one organization pays for several users. Subtract acquisition spending, support and actual fixed costs from the cohort’s revenue before judging profit. Stop paid promotion if the cost to win a payer exceeds three months of retained contribution for a subscription or one sale’s contribution for a one-off purchase.
+
 ## First 30 days
 
 1. **Week 1** — Ask five Zona 4 stores to compare their current dispatch ledger with this tool for one busy afternoon.
